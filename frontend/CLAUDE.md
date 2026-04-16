@@ -1,2 +1,2 @@
 @AGENTS.md
-the 
+@plan.md
